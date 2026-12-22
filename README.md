@@ -33,6 +33,10 @@ These positions are community findings. They have not all been independently ver
 4. In Draft, choose a size whose requirements and summary are green. If any requirement is red, lower Game Size and recheck the price. Give the game a name.
 5. Start development. Collect the timed bubbles with green timers to add progress. Open Results when ready, fix bugs if needed, and publish.
 
+## 10/10 combinations
+
+The [combination guide](./COMBOS.md) contains 59 unique concepts. The player reported 58 with 10/10 releases and 90–100% concept affinity. Two releases were previously observed, with one overlap. [Structured data](./combos.json) includes sources and links to the screenshots. Exact percentages are unavailable.
+
 ## Observed releases
 
 - RPG / Fantasy / Teenagers / All, AAA, $100, all six marketing options. Review 10/10, 13,609 new fans and zero bugs at release.

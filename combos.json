@@ -1,0 +1,974 @@
+{
+  "schema_version": 1,
+  "game": "Idle Game Dev Simulator",
+  "notes": [
+    "The player reported 58 combinations with 10/10 releases and conceptual affinity in the 90–100% range.",
+    "Concept screenshots show the selections and affinity symbols, not the final rating or the exact percentage.",
+    "Two releases were previously observed in a game session. One overlaps the screenshot set. The list contains 59 unique combinations.",
+    "A null value means the exact affinity or screenshot was not available. A high-affinity concept alone does not guarantee a 10/10 release."
+  ],
+  "combinations": [
+    {
+      "id": 1,
+      "genre": "Action",
+      "topic": "Mafia",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-001.png"
+    },
+    {
+      "id": 2,
+      "genre": "Action",
+      "topic": "Mafia",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-002.png"
+    },
+    {
+      "id": 3,
+      "genre": "Action",
+      "topic": "Mafia",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-003.png"
+    },
+    {
+      "id": 4,
+      "genre": "Action",
+      "topic": "Airplanes",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-004.png"
+    },
+    {
+      "id": 5,
+      "genre": "Action",
+      "topic": "Robots",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-005.png"
+    },
+    {
+      "id": 6,
+      "genre": "Action",
+      "topic": "Vampires",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-006.png"
+    },
+    {
+      "id": 7,
+      "genre": "Action",
+      "topic": "Wild West",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-007.png"
+    },
+    {
+      "id": 8,
+      "genre": "Action",
+      "topic": "Zombies",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-008.png"
+    },
+    {
+      "id": 9,
+      "genre": "Adventure",
+      "topic": "Wild West",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-009.png"
+    },
+    {
+      "id": 10,
+      "genre": "Adventure",
+      "topic": "Superheroes",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-010.png"
+    },
+    {
+      "id": 11,
+      "genre": "Adventure",
+      "topic": "Pirates",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-011.png"
+    },
+    {
+      "id": 12,
+      "genre": "Adventure",
+      "topic": "Fantasy",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-012.png"
+    },
+    {
+      "id": 13,
+      "genre": "Cinema",
+      "topic": "Fantasy",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-013.png"
+    },
+    {
+      "id": 14,
+      "genre": "Fighting",
+      "topic": "Gladiators",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-014.png"
+    },
+    {
+      "id": 15,
+      "genre": "Fighting",
+      "topic": "Robots",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-015.png"
+    },
+    {
+      "id": 16,
+      "genre": "Fighting",
+      "topic": "Superheroes",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-016.png"
+    },
+    {
+      "id": 17,
+      "genre": "Fighting",
+      "topic": "Werewolfs",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-017.png"
+    },
+    {
+      "id": 18,
+      "genre": "Horror",
+      "topic": "Aliens",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-018.png"
+    },
+    {
+      "id": 19,
+      "genre": "Horror",
+      "topic": "Space",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-019.png"
+    },
+    {
+      "id": 20,
+      "genre": "Horror",
+      "topic": "Vampires",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-020.png"
+    },
+    {
+      "id": 21,
+      "genre": "Horror",
+      "topic": "Zombies",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-021.png"
+    },
+    {
+      "id": 22,
+      "genre": "Novel",
+      "topic": "Apocalypse",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-022.png"
+    },
+    {
+      "id": 23,
+      "genre": "Novel",
+      "topic": "Fantasy",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-023.png"
+    },
+    {
+      "id": 24,
+      "genre": "Novel",
+      "topic": "Pirates",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-024.png"
+    },
+    {
+      "id": 25,
+      "genre": "Novel",
+      "topic": "Spies",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-025.png"
+    },
+    {
+      "id": 26,
+      "genre": "Novel",
+      "topic": "Werewolfs",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-026.png"
+    },
+    {
+      "id": 27,
+      "genre": "Platformer",
+      "topic": "Candy",
+      "audience": "Children",
+      "platform": "Mobile",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-027.png"
+    },
+    {
+      "id": 28,
+      "genre": "Platformer",
+      "topic": "Animals",
+      "audience": "Children",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-028.png"
+    },
+    {
+      "id": 29,
+      "genre": "Platformer",
+      "topic": "Birds",
+      "audience": "Children",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-029.png"
+    },
+    {
+      "id": 30,
+      "genre": "Puzzle",
+      "topic": "Candy",
+      "audience": "Children",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-030.png"
+    },
+    {
+      "id": 31,
+      "genre": "Puzzle",
+      "topic": "Detective",
+      "audience": "Adults",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-031.png",
+      "previous_release": {
+        "genre": "Puzzle",
+        "topic": "Detective",
+        "audience": "Adults",
+        "platform": "All",
+        "size": "AAA",
+        "price": 100,
+        "rating": 10
+      }
+    },
+    {
+      "id": 32,
+      "genre": "Puzzle",
+      "topic": "Prison",
+      "audience": "Adults",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-032.png"
+    },
+    {
+      "id": 33,
+      "genre": "Racing",
+      "topic": "Airplanes",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-033.png"
+    },
+    {
+      "id": 34,
+      "genre": "Racing",
+      "topic": "Cars",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-034.png"
+    },
+    {
+      "id": 35,
+      "genre": "Racing",
+      "topic": "Cyberpunk",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-035.png"
+    },
+    {
+      "id": 36,
+      "genre": "Racing",
+      "topic": "Space",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-036.png"
+    },
+    {
+      "id": 37,
+      "genre": "RPG",
+      "topic": "Castles",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-037.png"
+    },
+    {
+      "id": 38,
+      "genre": "RPG",
+      "topic": "Dragons",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-038.png"
+    },
+    {
+      "id": 39,
+      "genre": "RPG",
+      "topic": "Fantasy",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-039.png"
+    },
+    {
+      "id": 40,
+      "genre": "RPG",
+      "topic": "Medieval",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-040.png"
+    },
+    {
+      "id": 41,
+      "genre": "Sandbox",
+      "topic": "Fantasy",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-041.png"
+    },
+    {
+      "id": 42,
+      "genre": "Sandbox",
+      "topic": "Medieval",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-042.png"
+    },
+    {
+      "id": 43,
+      "genre": "Sandbox",
+      "topic": "Pirates",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-043.png"
+    },
+    {
+      "id": 44,
+      "genre": "Sandbox",
+      "topic": "Space",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-044.png"
+    },
+    {
+      "id": 45,
+      "genre": "Sandbox",
+      "topic": "Wild West",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-045.png"
+    },
+    {
+      "id": 46,
+      "genre": "Shooter",
+      "topic": "Contract Killer",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-046.png"
+    },
+    {
+      "id": 47,
+      "genre": "Shooter",
+      "topic": "Cyberpunk",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-047.png"
+    },
+    {
+      "id": 48,
+      "genre": "Shooter",
+      "topic": "Post Apocalyptic",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-048.png"
+    },
+    {
+      "id": 49,
+      "genre": "Shooter",
+      "topic": "World Wars",
+      "audience": "Adults",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-049.png"
+    },
+    {
+      "id": 50,
+      "genre": "Shooter",
+      "topic": "Wild West",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-050.png"
+    },
+    {
+      "id": 51,
+      "genre": "Shooter",
+      "topic": "Zombies",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-051.png"
+    },
+    {
+      "id": 52,
+      "genre": "Sports",
+      "topic": "Archery",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-052.png"
+    },
+    {
+      "id": 53,
+      "genre": "Sports",
+      "topic": "Cars",
+      "audience": "Teenagers",
+      "platform": "Console",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-053.png"
+    },
+    {
+      "id": 54,
+      "genre": "Strategy",
+      "topic": "Medieval",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-054.png"
+    },
+    {
+      "id": 55,
+      "genre": "Strategy",
+      "topic": "Mafia",
+      "audience": "Teenagers",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-055.png"
+    },
+    {
+      "id": 56,
+      "genre": "Strategy",
+      "topic": "World Wars",
+      "audience": "Adults",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-056.png"
+    },
+    {
+      "id": 57,
+      "genre": "Strategy",
+      "topic": "World Wars",
+      "audience": "Adults",
+      "platform": "PC",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-057.png"
+    },
+    {
+      "id": 58,
+      "genre": "Strategy",
+      "topic": "Detective",
+      "audience": "Adults",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "user_reported",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": [
+        90,
+        100
+      ],
+      "affinity_source": "user_reported_range",
+      "screenshot": "./combo-058.png"
+    },
+    {
+      "id": 59,
+      "genre": "RPG",
+      "topic": "Fantasy",
+      "audience": "Teenagers",
+      "platform": "All",
+      "release_rating": 10,
+      "rating_source": "previous_session_observed",
+      "conceptual_affinity_percent": null,
+      "conceptual_affinity_range_percent": null,
+      "affinity_source": null,
+      "screenshot": null,
+      "previous_release": {
+        "genre": "RPG",
+        "topic": "Fantasy",
+        "audience": "Teenagers",
+        "platform": "All",
+        "size": "AAA",
+        "price": 100,
+        "marketing": "All six options",
+        "rating": 10,
+        "new_fans": 13609,
+        "bugs_at_release": 0
+      }
+    }
+  ]
+}

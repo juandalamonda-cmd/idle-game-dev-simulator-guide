@@ -43,3 +43,7 @@ Player-provided in-game screenshots. Green slider handles show the selected posi
 | [slider-cinema-trials](./slider-cinema-trials.png) | Cinema slider trials |
 | [slider-published-example](./slider-published-example.png) | Published project slider example |
 | [concept-menu](./concept-menu.png) | Concept selection menu |
+
+## Concept combinations
+
+See the [combination guide](./COMBOS.md) for 58 additional player-provided concept screenshots.

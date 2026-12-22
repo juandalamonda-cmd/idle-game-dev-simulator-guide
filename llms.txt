@@ -4,3 +4,6 @@
 - [Spanish guide](./README.es.md).
 - [JSON data](./configuraciones.json): normalized genre presets and observed results.
 - [Screenshots](./SCREENSHOTS.md): original visual evidence.
+
+- [10/10 combinations](./combos.json): 59 unique concepts, including 58 player-reported combinations with screenshot links.
+- [Combination guide](./COMBOS.md) and [Spanish version](./COMBOS.es.md).

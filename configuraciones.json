@@ -241,8 +241,14 @@
     }
   ],
   "limitations": [
-    "Presets were read from screenshots. A 10/10 release has been observed for the two example concepts; every preset and combination has not been independently tested.",
+    "Presets were read from screenshots. Two releases were observed in a session. The additional concept combinations and their 90–100% affinity range were reported by the player, and have not all been independently tested.",
     "Review reactions are the correct choices indicated by the game in one session. Fan changes vary with the streak and studio.",
     "The applied reaction for the tutorial-hints review is unknown after a scrolling misclick."
-  ]
+  ],
+  "concept_combinations": {
+    "file": "./combos.json",
+    "unique_count": 59,
+    "screenshot_count": 58,
+    "description": "User-reported concepts and previously observed releases. See the data notes for scope."
+  }
 }

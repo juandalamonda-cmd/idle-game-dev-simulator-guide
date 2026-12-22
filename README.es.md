@@ -33,6 +33,10 @@ Son posiciones compartidas por jugadores. No se ha verificado una nota de 10/10 
 4. En Draft, comprueba los requisitos y la sumatoria. Si aparece rojo, baja Game Size y vuelve a revisar el precio. Añade un nombre.
 5. Inicia el desarrollo y recoge las burbujas con temporizador verde. Abre Results y corrige los errores antes de publicar si hace falta.
 
+## Combinaciones 10/10
+
+La [guía de combinaciones](./COMBOS.es.md) reúne 59 conceptos únicos. El jugador informó 58 con crítica 10/10 y afinidad conceptual del 90–100 %. Dos lanzamientos se habían observado antes y uno coincide. El [JSON](./combos.json) incluye las fuentes y enlaces a las capturas. No se conocen los porcentajes exactos.
+
 ## Resultados observados
 
 - RPG / Fantasy / Teenagers / All, AAA, $100, las seis opciones de marketing. Crítica 10/10, 13.609 fans nuevos y 0 errores.
