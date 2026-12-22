@@ -1,0 +1,6 @@
+# Idle Game Dev Simulator
+
+- [Guide](./README.md): design positions and workflow.
+- [Spanish guide](./README.es.md).
+- [JSON data](./configuraciones.json): normalized genre presets and observed results.
+- [Screenshots](./SCREENSHOTS.md): original visual evidence.

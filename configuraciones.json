@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "game": "Idle Game Dev Simulator",
+  "slider_scale": {
+    "min": 0,
+    "max": 10,
+    "step": 1,
+    "interpretation": "Normalized visual positions. 0 is the left endpoint and 10 is the right endpoint. These are positions, not quality scores.",
+    "axes": [
+      {
+        "left": "gameplay",
+        "right": "graphics"
+      },
+      {
+        "left": "story",
+        "right": "missions"
+      },
+      {
+        "left": "atmosphere",
+        "right": "mechanics"
+      },
+      {
+        "left": "easy",
+        "right": "hardcore"
+      }
+    ]
+  },
+  "genre_presets": {
+    "Action": {
+      "positions": [
+        4,
+        5,
+        5,
+        6
+      ],
+      "screenshot": "slider-action.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Adventure": {
+      "positions": [
+        7,
+        3,
+        6,
+        7
+      ],
+      "screenshot": "slider-adventure.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Cinema": {
+      "positions": [
+        9,
+        2,
+        2,
+        3
+      ],
+      "screenshot": "slider-cinema.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Fighting": {
+      "positions": [
+        3,
+        7,
+        7,
+        7
+      ],
+      "screenshot": "slider-fighting.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Horror": {
+      "positions": [
+        8,
+        4,
+        5,
+        6
+      ],
+      "screenshot": "slider-horror.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Novel": {
+      "positions": [
+        8,
+        2,
+        3,
+        3
+      ],
+      "screenshot": "slider-novel.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Platformer": {
+      "positions": [
+        3,
+        3,
+        4,
+        5
+      ],
+      "screenshot": "slider-platformer.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Puzzle": {
+      "positions": [
+        2,
+        2,
+        3,
+        6
+      ],
+      "screenshot": "slider-puzzle.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Racing": {
+      "positions": [
+        4,
+        7,
+        6,
+        6
+      ],
+      "screenshot": "slider-racing.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "RPG": {
+      "positions": [
+        8,
+        4,
+        6,
+        7
+      ],
+      "screenshot": "slider-rpg.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Sandbox": {
+      "positions": [
+        7,
+        5,
+        8,
+        5
+      ],
+      "screenshot": "slider-sandbox.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Shooter": {
+      "positions": [
+        4,
+        7,
+        6,
+        6
+      ],
+      "screenshot": "slider-shooter.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Sports": {
+      "positions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "screenshot": "slider-sports.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    },
+    "Strategy": {
+      "positions": [
+        5,
+        4,
+        6,
+        4
+      ],
+      "screenshot": "slider-strategy.png",
+      "evidence": "user-shared slider screenshot, read visually"
+    }
+  },
+  "tested_releases": [
+    {
+      "genre": "RPG",
+      "topic": "Fantasy",
+      "audience": "Teenagers",
+      "platform": "All",
+      "size": "AAA",
+      "price": 100,
+      "marketing": "All six options",
+      "rating": 10,
+      "new_fans": 13609,
+      "bugs_at_release": 0
+    },
+    {
+      "genre": "Puzzle",
+      "topic": "Detective",
+      "audience": "Adults",
+      "platform": "All",
+      "size": "AAA",
+      "price": 100,
+      "rating": 10
+    }
+  ],
+  "review_examples": [
+    {
+      "text": "It’s great to see such a quality execution.",
+      "correct_reaction": "Like",
+      "applied_reaction": "Like",
+      "observed_fan_change": 183
+    },
+    {
+      "text": "Improve responsiveness to player actions and controls.",
+      "correct_reaction": "Tip",
+      "applied_reaction": "Tip",
+      "observed_fan_change": 178
+    },
+    {
+      "text": "Events sometimes unfold in the most absurd way =)",
+      "correct_reaction": "Joke",
+      "applied_reaction": "Joke",
+      "observed_fan_change": 222
+    },
+    {
+      "text": "Needs more dynamics.",
+      "correct_reaction": "Negative",
+      "applied_reaction": "Tip",
+      "observed_fan_change": -69
+    },
+    {
+      "text": "Every action can turn into a comic situation =)",
+      "correct_reaction": "Joke",
+      "applied_reaction": "Joke",
+      "observed_fan_change": 181
+    },
+    {
+      "text": "Improve visual feedback on player actions.",
+      "correct_reaction": "Tip",
+      "applied_reaction": "Tip",
+      "observed_fan_change": 248
+    },
+    {
+      "text": "I loved the world and atmosphere.",
+      "correct_reaction": "Like",
+      "applied_reaction": "Like",
+      "observed_fan_change": 246
+    },
+    {
+      "text": "Add tutorial hints for newcomers.",
+      "correct_reaction": "Tip",
+      "applied_reaction": null,
+      "observed_fan_change": -70
+    }
+  ],
+  "limitations": [
+    "Presets were read from screenshots. A 10/10 release has been observed for the two example concepts; every preset and combination has not been independently tested.",
+    "Review reactions are the correct choices indicated by the game in one session. Fan changes vary with the streak and studio.",
+    "The applied reaction for the tutorial-hints review is unknown after a scrolling misclick."
+  ]
+}
